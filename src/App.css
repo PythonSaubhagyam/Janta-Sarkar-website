@@ -1,0 +1,352 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  color: #333;
+  background-color: #efeadd;
+  font-family: Inter, sans-serif;
+}
+
+.page-wrapper {
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 2rem;
+  display: flex;
+}
+
+.card {
+  background-color: #f0e6d2;
+  border-radius: 20px;
+  align-items: stretch;
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  overflow: hidden;
+  box-shadow: 0 20px 50px #0000000d, 0 5px 15px #00000008;
+}
+
+.image-section {
+  flex: 1.2;
+  position: relative;
+  overflow: hidden;
+}
+
+.image-overlay {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.background-image {
+  object-fit: cover;
+  object-position: center 10%;
+  background-color: #f0e6d2;
+  width: 100%;
+  height: 100%;
+}
+
+.form-section {
+  flex: 1;
+  justify-content: center;
+  align-items: center;
+  padding: 2.5rem 1.5rem;
+  display: flex;
+}
+
+.form-wrapper {
+  width: 100%;
+  max-width: 480px;
+}
+
+.badge {
+  color: #8b1c1c;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border: 1px solid #8b1c1c4d;
+  border-radius: 20px;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  padding: 0.3rem 0.8rem;
+  font-size: 0.7rem;
+  font-weight: 600;
+  display: inline-flex;
+}
+
+.badge .dot {
+  background-color: #8b1c1c;
+  border-radius: 50%;
+  justify-content: center;
+  align-items: center;
+  width: 6px;
+  height: 6px;
+  margin-right: 8px;
+}
+
+.heading {
+  color: #222;
+  margin-bottom: 0.5rem;
+  font-family: Merriweather, serif;
+  font-size: 2.1rem;
+  font-weight: 400;
+}
+
+.heading .highlight {
+  color: #8b1c1c;
+  font-weight: 700;
+}
+
+.subheading {
+  color: #666;
+  margin-bottom: 2rem;
+  font-size: 0.9rem;
+}
+
+.form-row {
+  gap: 1.5rem;
+  margin-bottom: 1.2rem;
+  display: flex;
+}
+
+.form-group {
+  flex-direction: column;
+  flex: 1;
+  margin-bottom: 1.2rem;
+  display: flex;
+}
+
+.form-row .form-group {
+  margin-bottom: 0;
+}
+
+label {
+  color: #222;
+  margin-bottom: 0.4rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.required {
+  color: #8b1c1c;
+}
+
+.optional {
+  color: #888;
+  margin-left: 5px;
+  font-size: 0.7rem;
+  font-weight: 400;
+}
+
+input,
+select,
+textarea {
+  color: #333;
+  background-color: #f9f6f0;
+  border: 1px solid #dbcfb9;
+  border-radius: 8px;
+  padding: 0.7rem 0.9rem;
+  font-family: inherit;
+  font-size: 0.85rem;
+  transition: all 0.2s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  background-color: #fafaf7;
+  border-color: #8b1c1c;
+  outline: none;
+  box-shadow: 0 0 0 3px #8b1c1c1a;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 70px;
+}
+
+.char-count {
+  text-align: right;
+  color: #888;
+  margin-top: 0.3rem;
+  font-size: 0.7rem;
+}
+
+.submit-btn {
+  color: #fff;
+  cursor: pointer;
+  background-color: #8b1c1c;
+  border: none;
+  border-radius: 8px;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  margin-top: 1rem;
+  padding: 0.9rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: background-color 0.2s, transform 0.1s;
+  display: flex;
+  box-shadow: 0 4px 14px #8b1c1c4d;
+}
+
+.submit-btn:hover {
+  background-color: #6b1515;
+}
+
+.submit-btn:active {
+  transform: translateY(2px);
+}
+
+.terms {
+  color: #888;
+  text-align: center;
+  margin-top: 1.2rem;
+  font-size: 0.7rem;
+  line-height: 1.4;
+}
+
+@media (min-width: 1400px) {
+  .card {
+    max-width: 1300px;
+  }
+  .heading {
+    font-size: 2.4rem;
+  }
+  .form-section {
+    padding: 3rem 2.5rem;
+  }
+}
+
+@media (max-width: 1024px) {
+  .page-wrapper {
+    padding: 1.5rem;
+  }
+  .card {
+    max-width: 960px;
+  }
+  .image-section {
+    flex: 1;
+  }
+  .form-section {
+    padding: 2rem 1.5rem;
+  }
+  .form-wrapper {
+    max-width: 420px;
+  }
+  .heading {
+    font-size: 1.8rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .page-wrapper {
+    align-items: flex-start;
+    padding: 1rem;
+  }
+  .card {
+    border-radius: 16px;
+    flex-direction: column;
+    max-width: 560px;
+  }
+  .image-section {
+    flex: none;
+    width: 100%;
+    height: 240px;
+  }
+  .form-section {
+    flex: none;
+    width: 100%;
+    padding: 2rem 1.5rem;
+  }
+  .form-wrapper {
+    max-width: 100%;
+  }
+  .form-row {
+    flex-direction: column;
+    gap: 0;
+    margin-bottom: 0;
+  }
+  .form-row .form-group {
+    margin-bottom: 1.2rem;
+  }
+  .heading {
+    font-size: 1.6rem;
+  }
+  .subheading {
+    margin-bottom: 1.5rem;
+    font-size: 0.85rem;
+  }
+  .badge {
+    margin-bottom: 1rem;
+    font-size: 0.65rem;
+  }
+  input,
+  textarea,
+  select {
+    max-width: 100%;
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .page-wrapper {
+    padding: 0.5rem;
+  }
+  .card {
+    border-radius: 12px;
+  }
+  .image-section {
+    height: 200px;
+  }
+  .form-section {
+    padding: 1.5rem 1rem;
+  }
+  .heading {
+    font-size: 1.4rem;
+  }
+  .subheading {
+    margin-bottom: 1.2rem;
+    font-size: 0.8rem;
+  }
+  .submit-btn {
+    padding: 0.8rem;
+    font-size: 0.85rem;
+  }
+  .terms {
+    font-size: 0.65rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .page-wrapper {
+    padding: 0.25rem;
+  }
+  .image-section {
+    height: 160px;
+  }
+  .form-section {
+    padding: 1.2rem 0.8rem;
+  }
+  .heading {
+    font-size: 1.25rem;
+  }
+  .badge {
+    padding: 0.25rem 0.6rem;
+    font-size: 0.6rem;
+  }
+  label {
+    font-size: 0.75rem;
+  }
+  input,
+  textarea,
+  select {
+    padding: 0.6rem 0.7rem;
+  }
+}
+
